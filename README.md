@@ -80,29 +80,24 @@ The application connects user input, backend processing and AI-generated content
 
 ## Application features
 
-### Personalised nutrition plans
+The application generates a personalised nutrition plan based on the information provided by the user.
 
-Generation of nutritional suggestions adapted to the user's profile, dietary preferences and physical activity.
+| Feature | Description |
+| :--- | :--- |
+| Personalised nutrition | Recommendations based on the user's profile and dietary preferences. |
+| Calorie estimation | Estimated daily energy requirements. |
+| Macronutrient distribution | Suggested intake of proteins, carbohydrates and fats. |
+| Meal planning | Daily meal and snack suggestions. |
+| Dietary alternatives | Recommendations adapted to food preferences and restrictions. |
+| Physical activity | Nutrition suggestions adjusted to the user's activity level. |
 
-### Calorie and macronutrient estimates
+## AI model integration
 
-Estimated daily calorie requirements and suggested distribution of proteins, carbohydrates and fats.
+The application uses the `llama-3.3-70b-versatile` model through the Groq API.
 
-### Daily meal plans
+User information is included in the prompt sent to the model, allowing it to generate personalised responses. The generated content is then converted from Markdown into HTML and displayed in the web interface.
 
-Generation of meal ideas based on the information provided by the user.
-
-### Dietary alternatives
-
-Suggestions that take into account food preferences and dietary restrictions.
-
-### Activity-based recommendations
-
-Nutritional suggestions adapted to different levels of physical activity.
-
-### Healthy snack suggestions
-
-Additional snack ideas included in the generated nutrition plan.
+The API credentials are managed through environment variables.
 
 ---
 
