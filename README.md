@@ -55,25 +55,37 @@ Generation and presentation of personalised nutritional suggestions, including:
 | `templates/index.html` | User interface and styling. |
 | `requirements.txt` | Python dependencies. |
 | `.env.example` | Environment configuration template. |
-| `.gitignore` | Excluded files and sensitive information. |
+| `.gitignore` | Files excluded from version control. |
 
 ---
 
 ## Getting started
 
-Install the required dependencies:
+### 1. Install dependencies
 
 ```bash
 pip install -r requirements.txt
 ```
 
-Create a `.env` file and configure your Groq API key:
+### 2. Configure the API key
+
+Obtain your own API key from the [Groq Console](https://console.groq.com/keys).
+
+Create a `.env` file by copying the provided template:
+
+```bash
+cp .env.example .env
+```
+
+Open the `.env` file and replace `your_api_key_here` with your own Groq API key.
 
 ```env
 GROQ_API_KEY=your_api_key_here
 ```
 
-Run the application:
+Keep your API key private. The `.env` file must not be uploaded to GitHub.
+
+### 3. Run the application
 
 ```bash
 python3 app.py
@@ -81,11 +93,11 @@ python3 app.py
 
 Open the application in your browser:
 
-http://127.0.0.1:5000
+[http://127.0.0.1:5000](http://127.0.0.1:5000)
 
 ## Technologies
 
-`Python` · `Flask` · `Groq API` · `Llama 3.3` · `HTML` · `CSS` · `Markdown`
+`Python` · `Flask` · `Groq API` · `Llama 3.3` · `HTML` · `CSS` · `Markdown` · `Python-dotenv`
 
 ---
 
